@@ -47,4 +47,4 @@ This is a browser-based 2D endless runner game developed as an academic project 
 
 Developed as an academic project to practise front-end web development and JavaScript programming.
 
-© 2026 Hashini Kawya. All rights reserved.
+© Hashini Kawya. All rights reserved.
