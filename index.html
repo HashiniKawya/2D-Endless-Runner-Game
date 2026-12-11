@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+
+<html>
+
+    <head>
+        <title>2D Game</title>
+        <link rel="icon" href="assets/images/Idle (1).png"/>
+        <link rel="stylesheet" href="style.css">
+    </head>
+
+    <body onkeyup="key(event);" class="body" onload="createBox();">
+
+        <div id="b" class="b">
+
+            <p class="Countsore">Score :</p>
+            <p id="score" class="score">0</p>
+            <img id="boy" class="boy" src="assets/images/Run (1).png"/>
+
+        </div>
+
+        <div id="end" class="end">
+
+            <div><img src="assets/images/gameover.png" class="gameover"/></div>
+            <div>Your Score</div>
+            <div id="endscore">0</div>
+            <button onclick="re();" class="btn">Try Again</button>
+
+        </div>
+
+        <div class="startBox" id="startBox">
+
+            <div>
+                <img src="assets/images/intro.png" class="intro">
+                <img src="assets/images/Idle (1).png" class="idleBoy" id="idleBoy"/>
+                <img src="assets/images/WELCOME.png" class="welcome"/>
+            </div> 
+            <div class="startTextBox">
+                <ul>
+                    <li>Click "ENTER" or "SPACE" to Start the game.</li>
+                    <li>Tap SPACE bar to jump over the obstacles.</li>
+                </ul>
+            </div>
+          
+       </div>
+
+        <script src="script.js"></script>
+    </body>
+
+</html>
